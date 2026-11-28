@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Alex Example — CV</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  @page { size: A4; margin: 5mm 16mm 12mm 16mm; }
+  @font-face { font-family: "CV Roboto"; font-weight: 400; src: local("Roboto"), local("Roboto-Regular"); }
+  @font-face { font-family: "CV Roboto"; font-weight: 500; src: local("Roboto Medium"), local("Roboto-Medium"); }
+  @font-face { font-family: "CV Roboto"; font-weight: 700; src: local("Roboto Bold"), local("Roboto-Bold"); }
+  :root { --ink: #000; --muted: #707070; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; background: #fff; }
+  body { font-family: "CV Roboto", "Roboto", Arial, Helvetica, sans-serif; font-variant-ligatures: none; font-size: 12px; line-height: 14px; color: var(--ink); -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  main { max-width: 178mm; margin: 0 auto; }
+  a { color: inherit; text-decoration: underline; text-underline-offset: 1px; }
+  p, ul, h1, h2 { margin: 0; }
+
+  .name { font-weight: 500; font-size: 37px; line-height: 40px; letter-spacing: -0.8px; text-transform: uppercase; }
+  .headline { font-weight: 700; font-size: 16.5px; line-height: 21px; margin-top: 1px; }
+  .contacts { display: grid; grid-template-columns: 69% 31%; margin-top: 10px; }
+  .contacts p { line-height: 17px; }
+  .contacts b { font-weight: 700; }
+
+  h2 { font-weight: 700; font-size: 18.5px; line-height: 22px; letter-spacing: -0.4px; margin-top: 10px; padding-bottom: 2px; border-bottom: 1px solid var(--ink); break-after: avoid-page; }
+  h2 + * { margin-top: 6px; }
+
+  .role { margin-top: 16px; break-inside: avoid-page; }
+  h2 + .role { margin-top: 6px; }
+  .role-head, .role-sub { display: flex; justify-content: space-between; gap: 16px; }
+  .role-head { font-weight: 700; }
+  .role-sub { color: var(--muted); }
+  .role-keep { break-inside: avoid-page; }
+
+  ul { padding-left: 24px; }
+  .role ul { margin-top: 8px; }
+  li + li { margin-top: 0; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1 class="name">Alex Example</h1>
+    <p class="headline">Senior Product Designer</p>
+    <div class="contacts">
+      <div>
+        <p><b>Portfolio:</b> <a href="https://www.notion.so/alex-example/Portfolio-Case-Studies-0a1b2c3d4e5f60718293a4b5c6d7e8f9">Case studies (Notion)</a></p>
+        <p><b>LinkedIn:</b> <a href="https://www.linkedin.com/in/alex-example">linkedin.com/in/alex-example</a></p>
+        <p><b>Email:</b> <a href="mailto:alex@example.com">alex@example.com</a></p>
+      </div>
+      <div>
+        <p><b>Phone:</b> +351 000 000 000</p>
+        <p><b>Location:</b> Lisbon, Portugal</p>
+      </div>
+    </div>
+  </header>
+
+  <section>
+    <h2>Summary</h2>
+    <p>Product designer with 6 years of experience in fintech and e-commerce. Designs mobile and web products end to end, from research and flows to UI and design systems. Works closely with product managers and engineers, and uses usability testing to check decisions before release.</p>
+  </section>
+
+  <section>
+    <h2>Tools</h2>
+    <p>Figma, FigJam, ProtoPie, Maze, Notion, Jira, Amplitude, basic HTML and CSS.</p>
+  </section>
+
+  <section>
+    <h2>Professional Experience</h2>
+
+    <article class="role">
+      <div class="role-keep">
+        <div class="role-head"><span>Senior Product Designer</span><span>Jan 2024 – Present</span></div>
+        <div class="role-sub"><span>Lumen Bank (example) | Mobile banking app (B2C, Fintech)</span><span>Lisbon, Portugal</span></div>
+      </div>
+      <ul>
+        <li>Redesigned the onboarding flow of the mobile banking app together with product and engineering; ran usability tests with 5–8 participants per round.</li>
+        <li>Built a Figma component library with two engineers and documented usage rules for three product teams.</li>
+        <li>Set up a lightweight review ritual for design decisions shared with product managers.</li>
+      </ul>
+    </article>
+
+    <article class="role">
+      <div class="role-keep">
+        <div class="role-head"><span>Product Designer</span><span>Mar 2022 – Dec 2023</span></div>
+        <div class="role-sub"><span>Lumen Bank (example) | Mobile banking app (B2C, Fintech)</span><span>Lisbon, Portugal</span></div>
+      </div>
+      <ul>
+        <li>Designed card management and payment screens for iOS and Android.</li>
+        <li>Prepared prototypes for user interviews and turned findings into prioritised design changes.</li>
+      </ul>
+    </article>
+
+    <article class="role">
+      <div class="role-keep">
+        <div class="role-head"><span>UI Designer</span><span>Jun 2020 – Feb 2022</span></div>
+        <div class="role-sub"><span>Brightcart (example) | E-commerce web app (B2C)</span><span>Porto, Portugal</span></div>
+      </div>
+      <ul>
+        <li>Designed product listing, cart and checkout screens for the web app.</li>
+        <li>Ran A/B tests of checkout copy together with the product manager.</li>
+      </ul>
+    </article>
+  </section>
+
+  <section>
+    <h2>Education</h2>
+    <ul>
+      <li>Example University, BA in Communication Design, 2016–2020</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Languages</h2>
+    <ul>
+      <li>Portuguese — Native</li>
+      <li>English — Professional Working Proficiency (C1)</li>
+    </ul>
+  </section>
+</main>
+</body>
+</html>
