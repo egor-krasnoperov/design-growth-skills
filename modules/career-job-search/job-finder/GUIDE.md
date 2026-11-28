@@ -75,7 +75,7 @@ Sometimes Claude asks you to send it the link to the vacancy list. Just send it 
 
 ## 6. Using it day to day
 
-1. **Press Refresh every two or three days.** The vacancy list is updated every morning. Refresh adds new vacancies to your base with your current filters and analyses the best of them.
+1. **Press Refresh every two or three days.** The vacancy list is updated every day. Refresh adds new vacancies to your base with your current filters and analyses the best of them.
 2. **If you want more analyses, press Analyse 20 more.** Claude analyses the next 20 vacancies.
 3. **Get a deep analysis before you apply.** Open a vacancy and press Get deep analysis. In a minute or two the report appears in the chat and on the board. It shows which requirements your experience covers, what your CV doesn't show and what could be clearer in it. Before you apply, open the original and make sure the vacancy is still open.
 4. **Mark your statuses.** After you apply, set Applied, then In progress or Rejected. That way no application gets lost.
@@ -111,7 +111,7 @@ You need a paid Claude plan, Pro or Max. In a test run on Max 5x, the first run 
 Only you. The board is created in your chat as a private artifact, and its data is available to your account only. The board stores your profile (years of experience, skills, domains and languages), your search conditions, the vacancies, the reports and your choices. The text of your CV and portfolio isn't on the board, and the reports only have short quotes from them. The chat with your CV is kept under Claude's usual rules.
 
 **Where do the vacancies come from, and how fresh are they?**
-A shared list of open design vacancies is rebuilt every morning. It comes from the open job dataset by Stapply, which collects postings from company career pages on Greenhouse, Lever, Ashby, Workable and other job platforms. At the end of November 2026 it had about 5,400 design vacancies. Vacancies posted only on LinkedIn or on a company's own site may be missing. Claude checks the analysed vacancies on the employer's site, and the others show the date of the list on the board. More in [where the vacancies come from](../README.md#where-the-vacancies-come-from).
+A shared list of open design vacancies is rebuilt every day. It comes from the open job dataset by Stapply, which collects postings from company career pages on Greenhouse, Lever, Ashby, Workable and other job platforms. At the end of November 2026 it had about 5,400 design vacancies. Vacancies posted only on LinkedIn or on a company's own site may be missing. Claude checks the analysed vacancies on the employer's site, and the others show the date of the list on the board. More in [where the vacancies come from](../README.md#where-the-vacancies-come-from).
 
 **What do the percentages and the ≈ sign mean? Why is the percentage lower after an analysis?**
 Job match shows how much of the vacancy's requirements your CV and portfolio support. With ≈ it's a quick estimate from keywords. Without it, the percentage comes from a table of requirements from the full posting, and required items count twice as much as preferred ones. It isn't an ATS score or a chance of getting an interview. If something isn't in your CV, that doesn't mean you lack the experience.
@@ -122,7 +122,7 @@ The quick estimate only sees the keywords in the list. The full posting has more
 Some sites don't let assistants read their pages. At the moment Claude can't read postings on Workable, Workday, Gem and Welcome to the Jungle, and the board marks them. Sometimes it can't read Ashby postings either, for companies with a very long list of vacancies. All of these keep the quick estimate. Open the original link and read the vacancy there.
 
 **Why did a vacancy turn out to be closed?**
-The list is built in the morning, and a company can close a vacancy at any time. Analysed vacancies were checked when they were analysed, the others weren't. A deep analysis opens the vacancy again and tells you if it has closed. After Refresh, analysed vacancies that have left the list are marked "not in the latest list". You can remove a closed vacancy with Hide in the ⋯ menu.
+The list is built once a day, and a company can close a vacancy at any time. Analysed vacancies were checked when they were analysed, the others weren't. A deep analysis opens the vacancy again and tells you if it has closed. After Refresh, analysed vacancies that have left the list are marked "not in the latest list". You can remove a closed vacancy with Hide in the ⋯ menu.
 
 **Does it work in ChatGPT or on the free Claude plan?**
 This hasn't been tested yet. On the free plan, Claude is meant to show the 10 best vacancies as a list in the chat, without a board. In ChatGPT and other assistants, the vacancies and reports come in the chat too.

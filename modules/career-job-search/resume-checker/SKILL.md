@@ -161,7 +161,7 @@ Identify, where present:
 - LinkedIn link;
 - other relevant sections.
 
-Do not penalize a resume merely because it uses different section names if the content is still clear and recognizable.
+Do not penalize a resume merely because it uses different section names, a different section order or fewer sections, if the content is still clear and recognizable. Treat the usual sections as recommendations that reduce risk, not as requirements. A missing section counts as a risk only when its absence makes the person's role, experience or contact details harder to understand or parse. Rate it as an Observation or a Minor risk, unless core information such as the experience itself is missing.
 
 ## 3. Determine visual-access confidence
 
@@ -254,7 +254,7 @@ Do not infer layout from extraction order when visual access is available.
 
 ## 2. Section recognition
 
-Check whether key sections such as Experience, Skills, Education, and Achievements are easy to identify.
+Check whether the sections the resume has, especially Experience, are easy to identify. Do not lower this criterion only because a section such as Skills, Achievements or Languages is absent, or because skills are given as a single Tools line. Use Partial or Fail only when a reader or parser would struggle to find the roles, dates or other core information.
 
 ## 3. Font and formatting reliability
 
@@ -394,7 +394,7 @@ Evaluate whether the experience clearly communicates work relevant to Product, U
 
 ## 7. Achievements and storytelling
 
-Evaluate whether the resume distinguishes meaningful contributions and outcomes from generic responsibility descriptions.
+Evaluate whether the resume distinguishes meaningful contributions and outcomes from generic responsibility descriptions. A separate Achievements section is not required. Evaluate this in Experience and in any other section where contributions appear.
 
 ## 8. Consistency across roles and sections
 
@@ -456,7 +456,8 @@ If it has a clear problem, provide a targeted improved version supported only by
 When reviewing Skills:
 
 - keep every skill explicitly listed in the resume;
-- distinguish **Hard Skills** and **Soft Skills**;
+- keep the format the resume uses. Separate **Hard Skills** and **Soft Skills** lists, a single Tools line or skills shown within Experience are all acceptable;
+- do not recommend adding a Soft Skills list or another section only to complete the structure;
 - add a skill only when it is supported elsewhere in the resume;
 - do not add generic skills simply because they are common for designers;
 - avoid duplicates and near-synonyms;
@@ -593,7 +594,8 @@ Examples:
 - a legitimate overlapping job period with no contradiction → usually Observation or no issue;
 - duplicated Achievements that waste space → usually Minor;
 - a summary metric that combines numbers from different companies as if they came from one → potentially Major;
-- image-only or badly broken parsing → Major ATS risk.
+- image-only or badly broken parsing → Major ATS risk;
+- a resume without an Achievements, Skills or Languages section, while roles and contributions remain clear → no issue or Observation.
 
 For each Minor or Major risk explain:
 
@@ -893,17 +895,19 @@ Apply the findings from the completed report and preserve only supported facts.
 
 ## ATS-safe document principles
 
-Use a text-first structure:
+Use a text-first structure. The order below is the recommended default.
 
 1. Name
 2. Headline
 3. Contact information
 4. Summary
-5. Skills
+5. Skills or Tools — a single line is enough
 6. Professional Experience
 7. Achievements — only when they add non-duplicative evidence
 8. Education
 9. Languages
+
+Leave out a section the resume has no supported content for. Do not add a section only to complete the list.
 
 Use a self-contained reference architecture derived from the format used in Egor Krasnoperov's resume: clear hierarchy, simple section order, compact contacts, reverse-chronological experience, and strong text extraction. The user does not need access to Egor's resume for this workflow. Do not copy personal content or force every resume into identical section choices.
 
@@ -972,6 +976,7 @@ Before finalizing, verify that:
 - strong sections were left alone;
 - weak sections explain why the issue matters;
 - suggested skills are clearly separated from confirmed skills;
+- missing or reordered sections were not penalized when the content stays clear;
 - experience bullets were evaluated before being rewritten;
 - all visible experience bullets were reviewed before consolidation decisions;
 - the report prioritizes material problems over cosmetic edits;
