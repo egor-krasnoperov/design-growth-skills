@@ -37,7 +37,7 @@ The [Job Finder guide](job-finder/GUIDE.md) walks you through the first run step
 ## How Job Finder works
 
 1. Job Finder writes a short profile from your CV and, if you share it, your portfolio or website, with your years of experience, skills, product domains and languages. It shows the profile to you and starts the search only after you confirm it. Your contacts and the texts of your CV and portfolio don't go into it.
-2. It reads a shared list of open design vacancies that is rebuilt every morning. See [where the vacancies come from](#where-the-vacancies-come-from).
+2. It reads a shared list of open design vacancies that is rebuilt every day. See [where the vacancies come from](#where-the-vacancies-come-from).
 3. From the list it puts together your personal base. It holds the vacancies of your roles in your city in any work format, remote vacancies open to your country, your region or the whole world, and vacancies in the countries you'd relocate to. The base is a bit wider than your conditions, so you can widen the board's filters without a new search. It sits on the board as a file.
 4. It sorts the vacancies by Job match, a quick estimate of how many of the posting's key requirements your profile covers.
 5. It reads the 20 best on the employer's live page and writes a summary and a short analysis of each. The analysis has up to 8 main requirements with their status, a percentage calculated with the same formula as the deep analysis, what matches, what's missing and what to check. It skips the closed vacancies and the ones that don't fit your place or US working hours, and takes the next.
@@ -57,7 +57,7 @@ The percentage shows how much of the vacancy your CV and portfolio currently sup
 
 ## Where the vacancies come from
 
-The daily list is built from the open job dataset by [Stapply](https://github.com/kalil0321/ats-scrapers), which collects postings from company career pages on Greenhouse, Lever, Ashby, Workable and other job platforms. The data is under CC0 1.0. A [small program](jobs-feed/README.md) in this repository keeps the digital design and UX research roles every morning and adds the place, work format, level and requirement keywords.
+The daily list is built from the open job dataset by [Stapply](https://github.com/kalil0321/ats-scrapers), which collects postings from company career pages on Greenhouse, Lever, Ashby, Workable and other job platforms. The data is under CC0 1.0. A [small program](jobs-feed/README.md) in this repository keeps the digital design and UX research roles every day and adds the place, work format, level and requirement keywords.
 
 Each vacancy belongs to its employer. The list keeps only short facts, requirement keywords and the link to the employer's posting, never the posting text. It holds no personal data.
 

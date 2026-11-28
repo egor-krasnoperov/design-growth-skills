@@ -3,7 +3,7 @@ name: Daily design jobs list
 # Builds the list of digital design vacancies that Job Finder reads, and publishes it to the jobs-feed branch.
 on:
   schedule:
-    - cron: '30 6 * * *'
+    - cron: '30 20 * * *'  # 21:30 in Berlin in winter, 22:30 in summer; Stapply publishes its data in the afternoon or evening (UTC)
   workflow_dispatch:
   push:
     paths:

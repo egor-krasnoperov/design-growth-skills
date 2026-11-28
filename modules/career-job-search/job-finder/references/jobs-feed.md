@@ -1,6 +1,6 @@
 # Daily jobs list
 
-A list of open digital design and UX research vacancies, rebuilt every morning from the open job dataset by [Stapply](https://github.com/kalil0321/ats-scrapers) (data under CC0 1.0) by the program in [`../../jobs-feed`](../../jobs-feed). Each vacancy belongs to its employer. The list keeps only short facts, requirement keywords and the link to the employer's posting, never the posting text.
+A list of open digital design and UX research vacancies, rebuilt every day from the open job dataset by [Stapply](https://github.com/kalil0321/ats-scrapers) (data under CC0 1.0) by the program in [`../../jobs-feed`](../../jobs-feed). Each vacancy belongs to its employer. The list keeps only short facts, requirement keywords and the link to the employer's posting, never the posting text.
 
 ## Reading the list
 
