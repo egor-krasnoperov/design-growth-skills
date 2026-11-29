@@ -261,7 +261,9 @@
     .dialog-rail button { min-height: 40px; margin-left: -10px; padding: 8px 10px; border-radius: 999px; color: var(--muted);
       font-size: 14px; line-height: 20px; text-align: left; text-decoration: none; }
     /* Match looks the same as on the card: the target icon and the word, black, no button shape */
-    .dialog-rail .rail-match { display: inline-flex; align-items: center; gap: 8px; margin-bottom: 4px; color: var(--ink); }
+    .dialog-rail .rail-match { display: inline-flex; align-items: center; gap: 8px; color: var(--ink); }
+    /* Tailor my CV follows Get deep analysis and looks the same, black; the plain grey actions start after a small gap */
+    .dialog-rail .copy-request { margin-bottom: 4px; color: var(--ink); }
     .dialog-rail .rail-match:disabled { color: var(--muted); cursor: default; }
     .dialog-rail .rail-status { display: inline-flex; align-items: center; gap: 8px; }
     .dialog-rail .rail-status[data-set="true"] { color: var(--ink); }
@@ -338,7 +340,7 @@
       .filter-option:hover { background: #f6f6f6; }
       .dialog-icon:hover { background: var(--card); }
       .details-dialog[data-scrolled="true"] #close-detail:hover { background: var(--card); }
-      .dialog-rail button:not(.rail-match):hover { color: var(--ink); }
+      .dialog-rail button:not(.rail-match):not(.copy-request):hover { color: var(--ink); }
       .chip button:hover { color: var(--ink); background: #e8e8e8; }
       .profile-cv:hover, #filters-reset:hover, .filters-head button:hover, .pill:not([aria-pressed="true"]):hover { color: var(--ink); }
     }
@@ -445,7 +447,7 @@
       .about-table th { margin-bottom: 4px; font-size: 14px; line-height: 20px; }
       .dialog-shell { display: flex; flex-direction: column; gap: 16px; padding: 24px 24px 48px; }
       .dialog-rail { position: static; flex-direction: row; flex-wrap: wrap; align-items: center; gap: 8px; padding-right: 52px; }
-      .dialog-rail .rail-match { margin: 0; }
+      .dialog-rail .rail-match, .dialog-rail .copy-request { margin: 0; }
       .dialog-rail .rail-result { flex-basis: 100%; margin: 0; }
       .copy-feedback { flex-basis: 100%; }
     }
@@ -540,7 +542,7 @@
   </dialog>
   <dialog class="details-dialog" id="details" aria-labelledby="detail-title">
     <div class="close-anchor"><button class="dialog-icon" id="close-detail" type="button" aria-label="Close"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg></button></div>
-    <div class="dialog-shell"><aside class="dialog-rail" aria-label="Report actions"><p id="rail-result" class="rail-result" hidden></p><button id="run-detail-match" class="rail-match" type="button"><svg class="rail-icon" viewBox="2 2 20 20" aria-hidden="true"><path d="M8.89583 19.375C7.92361 18.9583 7.07292 18.3854 6.34375 17.6562C5.61458 16.9271 5.04167 16.0764 4.625 15.1042C4.20833 14.1319 4 13.0938 4 11.9896C4 10.8854 4.20833 9.85069 4.625 8.88542C5.04167 7.92014 5.61458 7.07292 6.34375 6.34375C7.07292 5.61458 7.92361 5.04167 8.89583 4.625C9.86806 4.20833 10.9062 4 12.0104 4C13.1146 4 14.1493 4.20833 15.1146 4.625C16.0799 5.04167 16.9271 5.61458 17.6562 6.34375C18.3854 7.07292 18.9583 7.92014 19.375 8.88542C19.7917 9.85069 20 10.8854 20 11.9896C20 13.0938 19.7917 14.1319 19.375 15.1042C18.9583 16.0764 18.3854 16.9271 17.6562 17.6562C16.9271 18.3854 16.0799 18.9583 15.1146 19.375C14.1493 19.7917 13.1146 20 12.0104 20C10.9062 20 9.86806 19.7917 8.89583 19.375ZM16.6042 16.6042C17.8681 15.3403 18.5 13.8056 18.5 12C18.5 10.1944 17.8681 8.65972 16.6042 7.39583C15.3403 6.13194 13.8056 5.5 12 5.5C10.1944 5.5 8.65972 6.13194 7.39583 7.39583C6.13194 8.65972 5.5 10.1944 5.5 12C5.5 13.8056 6.13194 15.3403 7.39583 16.6042C8.65972 17.8681 10.1944 18.5 12 18.5C13.8056 18.5 15.3403 17.8681 16.6042 16.6042ZM8.45833 15.5417C7.48611 14.5694 7 13.3889 7 12C7 10.6111 7.48611 9.43056 8.45833 8.45833C9.43056 7.48611 10.6111 7 12 7C13.3889 7 14.5694 7.48611 15.5417 8.45833C16.5139 9.43056 17 10.6111 17 12C17 13.3889 16.5139 14.5694 15.5417 15.5417C14.5694 16.5139 13.3889 17 12 17C10.6111 17 9.43056 16.5139 8.45833 15.5417ZM14.4792 14.4792C15.1597 13.7986 15.5 12.9722 15.5 12C15.5 11.0278 15.1597 10.2014 14.4792 9.52083C13.7986 8.84028 12.9722 8.5 12 8.5C11.0278 8.5 10.2014 8.84028 9.52083 9.52083C8.84028 10.2014 8.5 11.0278 8.5 12C8.5 12.9722 8.84028 13.7986 9.52083 14.4792C10.2014 15.1597 11.0278 15.5 12 15.5C12.9722 15.5 13.7986 15.1597 14.4792 14.4792ZM10.9375 13.0625C10.6458 12.7708 10.5 12.4167 10.5 12C10.5 11.5833 10.6458 11.2292 10.9375 10.9375C11.2292 10.6458 11.5833 10.5 12 10.5C12.4167 10.5 12.7708 10.6458 13.0625 10.9375C13.3542 11.2292 13.5 11.5833 13.5 12C13.5 12.4167 13.3542 12.7708 13.0625 13.0625C12.7708 13.3542 12.4167 13.5 12 13.5C11.5833 13.5 11.2292 13.3542 10.9375 13.0625Z"/></svg><span>Get deep analysis</span></button><button class="rail-status" id="status-trigger" type="button" aria-haspopup="dialog" aria-expanded="false" aria-controls="filter-dialog"></button><button class="rail-action" id="download-report" type="button" hidden><svg class="rail-icon" viewBox="0 -960 960 960" aria-hidden="true"><path d="M480-320 280-520l56-58 104 104v-326h80v326l104-104 56 58-200 200ZM240-160q-33 0-56.5-23.5T160-240v-120h80v120h480v-120h80v120q0 33-23.5 56.5T720-160H240Z"/></svg><span>Download report</span></button><button class="rail-action copy-request" id="copy-request" type="button" hidden><svg class="rail-icon" viewBox="0 -960 960 960" aria-hidden="true"><path d="M200-200h57l391-391-57-57-391 391v57Zm-80 80v-170l528-527q12-11 26.5-17t30.5-6q16 0 31 6t26 18l55 56q12 11 17.5 26t5.5 30q0 16-5.5 30.5T817-647L290-120H120Zm640-584-56-56 56 56Zm-141 85-28-29 57 57-29-28Z"/></svg><span>Tailor my CV</span></button><span id="copy-feedback" class="copy-feedback" role="status" aria-live="polite"></span></aside><div class="dialog-main"><div class="dialog-head"><span id="detail-company"></span></div>
+    <div class="dialog-shell"><aside class="dialog-rail" aria-label="Report actions"><p id="rail-result" class="rail-result" hidden></p><button id="run-detail-match" class="rail-match" type="button"><svg class="rail-icon" viewBox="2 2 20 20" aria-hidden="true"><path d="M8.89583 19.375C7.92361 18.9583 7.07292 18.3854 6.34375 17.6562C5.61458 16.9271 5.04167 16.0764 4.625 15.1042C4.20833 14.1319 4 13.0938 4 11.9896C4 10.8854 4.20833 9.85069 4.625 8.88542C5.04167 7.92014 5.61458 7.07292 6.34375 6.34375C7.07292 5.61458 7.92361 5.04167 8.89583 4.625C9.86806 4.20833 10.9062 4 12.0104 4C13.1146 4 14.1493 4.20833 15.1146 4.625C16.0799 5.04167 16.9271 5.61458 17.6562 6.34375C18.3854 7.07292 18.9583 7.92014 19.375 8.88542C19.7917 9.85069 20 10.8854 20 11.9896C20 13.0938 19.7917 14.1319 19.375 15.1042C18.9583 16.0764 18.3854 16.9271 17.6562 17.6562C16.9271 18.3854 16.0799 18.9583 15.1146 19.375C14.1493 19.7917 13.1146 20 12.0104 20C10.9062 20 9.86806 19.7917 8.89583 19.375ZM16.6042 16.6042C17.8681 15.3403 18.5 13.8056 18.5 12C18.5 10.1944 17.8681 8.65972 16.6042 7.39583C15.3403 6.13194 13.8056 5.5 12 5.5C10.1944 5.5 8.65972 6.13194 7.39583 7.39583C6.13194 8.65972 5.5 10.1944 5.5 12C5.5 13.8056 6.13194 15.3403 7.39583 16.6042C8.65972 17.8681 10.1944 18.5 12 18.5C13.8056 18.5 15.3403 17.8681 16.6042 16.6042ZM8.45833 15.5417C7.48611 14.5694 7 13.3889 7 12C7 10.6111 7.48611 9.43056 8.45833 8.45833C9.43056 7.48611 10.6111 7 12 7C13.3889 7 14.5694 7.48611 15.5417 8.45833C16.5139 9.43056 17 10.6111 17 12C17 13.3889 16.5139 14.5694 15.5417 15.5417C14.5694 16.5139 13.3889 17 12 17C10.6111 17 9.43056 16.5139 8.45833 15.5417ZM14.4792 14.4792C15.1597 13.7986 15.5 12.9722 15.5 12C15.5 11.0278 15.1597 10.2014 14.4792 9.52083C13.7986 8.84028 12.9722 8.5 12 8.5C11.0278 8.5 10.2014 8.84028 9.52083 9.52083C8.84028 10.2014 8.5 11.0278 8.5 12C8.5 12.9722 8.84028 13.7986 9.52083 14.4792C10.2014 15.1597 11.0278 15.5 12 15.5C12.9722 15.5 13.7986 15.1597 14.4792 14.4792ZM10.9375 13.0625C10.6458 12.7708 10.5 12.4167 10.5 12C10.5 11.5833 10.6458 11.2292 10.9375 10.9375C11.2292 10.6458 11.5833 10.5 12 10.5C12.4167 10.5 12.7708 10.6458 13.0625 10.9375C13.3542 11.2292 13.5 11.5833 13.5 12C13.5 12.4167 13.3542 12.7708 13.0625 13.0625C12.7708 13.3542 12.4167 13.5 12 13.5C11.5833 13.5 11.2292 13.3542 10.9375 13.0625Z"/></svg><span>Get deep analysis</span></button><button class="rail-action copy-request" id="copy-request" type="button"><svg class="rail-icon" viewBox="0 -960 960 960" aria-hidden="true"><path d="M200-200h57l391-391-57-57-391 391v57Zm-80 80v-170l528-527q12-11 26.5-17t30.5-6q16 0 31 6t26 18l55 56q12 11 17.5 26t5.5 30q0 16-5.5 30.5T817-647L290-120H120Zm640-584-56-56 56 56Zm-141 85-28-29 57 57-29-28Z"/></svg><span>Tailor my CV</span></button><button class="rail-status" id="status-trigger" type="button" aria-haspopup="dialog" aria-expanded="false" aria-controls="filter-dialog"></button><button class="rail-action" id="download-report" type="button" hidden><svg class="rail-icon" viewBox="0 -960 960 960" aria-hidden="true"><path d="M480-320 280-520l56-58 104 104v-326h80v326l104-104 56 58-200 200ZM240-160q-33 0-56.5-23.5T160-240v-120h80v120h480v-120h80v120q0 33-23.5 56.5T720-160H240Z"/></svg><span>Download report</span></button><span id="copy-feedback" class="copy-feedback" role="status" aria-live="polite"></span></aside><div class="dialog-main"><div class="dialog-head"><span id="detail-company"></span></div>
     <h2 id="detail-title"></h2><p class="dialog-meta" id="detail-meta"></p><p class="published-line" id="published-line"></p><p class="source-line"><span id="source-facts"></span><a id="job-source" target="_blank" rel="noopener noreferrer" hidden>View original job ↗</a><span id="source-missing" hidden>Original job link unavailable</span></p>
     <section id="description-panel"></section>
     <section id="match-panel"></section>
@@ -643,8 +645,8 @@
       $('last-updated').hidden = !updatedText;
     }
     applyHeader();
-    // Tailor my CV (Resume Matcher) is stage 2: the button stays in the code but is not shown in the first version.
-    var features = {tailor:false};
+    // Tailor my CV runs Resume Matcher in the chat (from 29 November 2026).
+    var features = {tailor:true};
     var defaults = {view:'all',sort:'match',ascending:false};
     // Application statuses are set only by the person, in the card menu or the vacancy dialog; the agent never sets them.
     // A job is in one pile at most: Saved, one of these statuses, or Hidden. All jobs shows every job that is not hidden.
@@ -1376,7 +1378,8 @@
       $('rail-result').hidden = !result && !quick;
       $('rail-result').textContent = report ? deepLabel(report) : active.match ? 'Job match ≈ ' + active.match + '%' : result ? 'Demo match' : quick ? quickLabel(quick) : '';
       $('download-report').hidden = !result;
-      $('copy-request').hidden = !result || !features.tailor;
+      // Shown with or without a report: Resume Matcher runs the deep analysis first when there is none.
+      $('copy-request').hidden = !features.tailor;
       // Once the report has arrived, the note about the request sent to the chat has done its job.
       if (result && $('copy-feedback').dataset.host === 'true') { $('copy-feedback').textContent = ''; delete $('copy-feedback').dataset.host; }
     }
@@ -1538,25 +1541,14 @@
       lines.push('## Job description', '', active.description || 'Full job description is not available.', '');
       saveTextFile('job-match-report.md', lines.join('\n'), 'text/markdown;charset=utf-8');
     };
-    $('copy-request').onclick = async function () {
+    // Tailor my CV: the host hands it to the chat, where Claude runs Resume Matcher. Without a host the request is copied.
+    var resumeMatcherUrl = 'https://github.com/egor-krasnoperov/design-growth-skills/blob/main/modules/career-job-search/resume-matcher/SKILL.md';
+    $('copy-request').onclick = function () {
       if (!active) return;
       if (runAction('tailor', active.id)) return;
-      var source = $('job-source').hidden ? 'Not provided' : $('job-source').href;
-      var description = active.description || 'Full job description not provided.';
-      var report = $('match-panel').innerText.trim();
-      // Based on the Resume Matcher method, without its permission to estimate numbers: nothing is invented.
-      var request = ['Please tailor my CV for this vacancy, using the match report below and its recommendations.', '',
-        'Rules:',
-        '- Use only facts from my CV. Never invent or exaggerate experience, skills, results or numbers.',
-        '- Keep every job and project from my CV.',
-        '- CV headline: use this vacancy\'s job title if it honestly describes my experience; otherwise suggest the closest truthful title and explain why. Keep my original job titles in the experience section.',
-        '- Rewrite each role as results relevant to this vacancy (action, context, result). Keep existing metrics; where there are none, describe scope, before and after, and the qualitative outcome instead of adding numbers.',
-        '- Skills: add the vacancy\'s skills only where my experience supports them.',
-        '- Keep my original achievements; add up to three standout ones from my roles without repeating the experience section.',
-        '- List what you changed and why, and ask me about anything missing or unclear.',
-        '- If tailoring would not help for this vacancy, say so and explain why.', '', '# Vacancy', active.title + ' — ' + active.company, $('detail-meta').textContent, 'Published: ' + (active.publishedAt || 'Not provided'), 'Source: ' + source, '', '## Job description', description, '', '## Existing match report', report, '', 'Use my CV if it is available in this conversation; otherwise ask me to provide it.'].join('\n');
-      try { await navigator.clipboard.writeText(request); $('copy-feedback').textContent = agentHasCV ? 'Copied. Paste it into your agent chat.' : 'Copied. Paste it into your agent chat and add your CV if needed.'; }
-      catch (_) { $('agent-request').value = request; $('agent-request').hidden = false; $('agent-request').focus(); $('agent-request').select(); $('copy-feedback').textContent = 'Select and copy the request.'; }
+      var source = $('job-source').hidden ? '' : $('job-source').href;
+      copyRequest('CV tailoring request from Personal Job Board. Vacancy "' + (active.title || 'Untitled') + '"' + (active.company ? ' at ' + active.company : '') +
+        ', id ' + active.id + (source ? ', original posting ' + source : '') + '. Tailor my CV for it with Resume Matcher, ' + resumeMatcherUrl + '.', active.id);
     };
     // On desktop the repository link sits under the navigation; it steps aside when the window is too short for both.
     function placeCorner() {
@@ -2182,7 +2174,8 @@
         var kinds = {
           match: { label: 'Deep analysis', what: 'the deep analysis', button: 'Get deep analysis', result: 'The result will appear here.' },
           refresh: { label: 'Refresh search', what: 'the search', button: 'Refresh', result: 'New vacancies will appear here.' },
-          tailor: { label: 'Tailor CV', what: 'CV tailoring', button: 'Tailor my CV', result: 'The result will appear here.' },
+          // Resume Matcher answers in the chat, so the tailored CV is there and not on the board.
+          tailor: { label: 'Tailor CV', what: 'CV tailoring', button: 'Tailor my CV', result: 'The tailored CV will appear in the chat.' },
           analyze: { label: 'Analyse more', what: 'the short analysis', button: 'Analyse more', result: 'The analyses will appear on the cards.' }
         };
         // How many vacancies "Analyse more" asks for: a whole number from 1 to 100, 20 when the board sends none.

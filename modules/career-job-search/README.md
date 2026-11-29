@@ -20,7 +20,7 @@ Job Finder collects the vacancies it finds on your own [Personal Job Board](pers
 - On the free plan, Claude shows the 10 best vacancies as a list in the chat. In other assistants, you get the list and reports in the chat too.
 - You can download the board as an HTML file and keep working with it in a browser.
 
-Tailoring your CV for a vacancy works in the chat with [Resume Matcher](resume-matcher/SKILL.md). The board doesn't have a button for it yet.
+To tailor your CV for a vacancy, press Tailor my CV in its window on the board, or ask in the chat. Both run [Resume Matcher](resume-matcher/SKILL.md), and the tailored CV comes as a PDF in the chat.
 
 ## Getting started
 
