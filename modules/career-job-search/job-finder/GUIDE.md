@@ -69,7 +69,7 @@ Sometimes Claude asks you to send it the link to the vacancy list. Just send it 
 - An analysed vacancy has a summary of the posting, its main requirements with their status, strengths, gaps and what to check.
 - The others have About this job, the facts from the list next to your profile, such as the years of experience, skills and languages the vacancy asks for.
 - If Claude can't read the vacancy's site, the window says so.
-- Every window has a link to the original and the Get deep analysis button.
+- Every window has a link to the original, the Get deep analysis button and Tailor my CV.
 
 **At the bottom**, Download HTML saves the board as a file.
 
@@ -78,9 +78,10 @@ Sometimes Claude asks you to send it the link to the vacancy list. Just send it 
 1. **Press Refresh every two or three days.** The vacancy list is updated every day. Refresh adds new vacancies to your base with your current filters and analyses the best of them.
 2. **If you want more analyses, press Analyse 20 more.** Claude analyses the next 20 vacancies.
 3. **Get a deep analysis before you apply.** Open a vacancy and press Get deep analysis. In a minute or two the report appears in the chat and on the board. It shows which requirements your experience covers, what your CV doesn't show and what could be clearer in it. Before you apply, open the original and make sure the vacancy is still open.
-4. **Mark your statuses.** After you apply, set Applied, then In progress or Rejected. That way no application gets lost.
+4. **Tailor your CV for the vacancies you choose.** Open a vacancy and press Tailor my CV. Claude adjusts your CV for it with [Resume Matcher](../resume-matcher/SKILL.md), using only what your CV already shows. It asks about gaps, shows what it changed and makes a PDF after your yes. It also gives pointers for the cover letter, and you write the letter yourself. The tailored CV is in the chat, not on the board.
+5. **Mark your statuses.** After you apply, set Applied, then In progress or Rejected. That way no application gets lost.
 
-These three buttons send a request to the chat. Each time, Claude asks in its own window whether the board may send it a message. Press Send.
+These four buttons send a request to the chat. Each time, Claude asks in its own window whether the board may send it a message. Press Send.
 
 ## 7. How the board gets more accurate
 
@@ -97,7 +98,6 @@ What isn't there yet. The board doesn't learn from your analyses and choices, an
 
 None of this exists yet. These are plans for the next versions, and the order may change.
 
-- **CV tailoring on the board.** A button on the board that tailors your CV for the vacancy you're looking at. For now this works in the chat with [Resume Matcher](../resume-matcher/SKILL.md). It adjusts your CV using only what it already shows, exports it as a PDF and gives cover letter pointers. You write the letter yourself.
 - **Company preparation.** Before an interview, Claude gathers the key facts about the company and its product.
 - **A review of your whole search.** After several analyses, Claude looks at all the reports together. It shows which gaps repeat from vacancy to vacancy, which domains fit you best and what you could change in your search.
 
