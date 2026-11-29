@@ -84,14 +84,15 @@ This module helps designers prepare for a job search, from reviewing their appli
 - [Portfolio Checker](modules/career-job-search/portfolio-checker/SKILL.md) reviews how a designer's portfolio may come across to a hiring manager for a target role.
 - [Job Finder](modules/career-job-search/job-finder/SKILL.md) *(beta)* finds current design vacancies that fit what you're looking for and collects them on your own [Personal Job Board](modules/career-job-search/personal-job-board/README.md).
 - [Job Matcher](modules/career-job-search/job-matcher/SKILL.md) *(beta)* compares your CV with a specific vacancy and shows what is supported, what is missing and what to clarify.
+- [Resume Matcher](modules/career-job-search/resume-matcher/SKILL.md) *(beta)* adapts your CV to a specific vacancy using only facts from it, exports an ATS-friendly PDF and gives pointers for the cover letter.
 
 Each skill can be used on its own.
 
-Job Finder, Job Matcher and Personal Job Board are in beta. They were built and tested in Claude first, and the board needs Claude on a paid plan. In other assistants you get the same list and reports in the chat. [How they work, what was tested and the known limits](modules/career-job-search/README.md#how-job-finder-works).
+Job Finder, Job Matcher, Resume Matcher and Personal Job Board are in beta. They were built and tested in Claude first, and the board needs Claude on a paid plan. In other assistants you get the same list and reports in the chat. [How they work, what was tested and the known limits](modules/career-job-search/README.md#how-job-finder-works).
 
 ### Planned skills
 
-Resume Matcher, for tailoring a CV to a vacancy with an ATS-friendly PDF, and Mock Interview are planned for this module. They are not available in this repository yet.
+Mock Interview is planned for this module. It is not available in this repository yet.
 
 ## How the skills work together
 

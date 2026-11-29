@@ -97,8 +97,7 @@ What isn't there yet. The board doesn't learn from your analyses and choices, an
 
 None of this exists yet. These are plans for the next versions, and the order may change.
 
-- **Tailoring your CV for a vacancy.** Claude suggests how to adjust your CV for a specific vacancy, using only what your CV and portfolio already show, and exports it as a PDF.
-- **Cover letter pointers.** Claude points out what to pay attention to, which strengths to lead with and how to present your experience for this vacancy. You write the letter yourself.
+- **CV tailoring on the board.** A button on the board that tailors your CV for the vacancy you're looking at. For now this works in the chat with [Resume Matcher](../resume-matcher/SKILL.md). It adjusts your CV using only what it already shows, exports it as a PDF and gives cover letter pointers. You write the letter yourself.
 - **Company preparation.** Before an interview, Claude gathers the key facts about the company and its product.
 - **A review of your whole search.** After several analyses, Claude looks at all the reports together. It shows which gaps repeat from vacancy to vacancy, which domains fit you best and what you could change in your search.
 

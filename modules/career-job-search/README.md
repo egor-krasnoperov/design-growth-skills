@@ -10,6 +10,7 @@ These skills help Product, UX, and UI designers and design leaders prepare their
 | [Resume Checker](resume-checker/SKILL.md) | What does my resume communicate, and what could make it clearer and more effective? | Your existing resume and any relevant role context. |
 | [Job Finder](job-finder/SKILL.md) *(beta)* | Which current vacancies fit what I'm looking for? | Your CV, a portfolio or website link if you have one, and a few answers about the roles, level, location and work format you want. |
 | [Job Matcher](job-matcher/SKILL.md) *(beta)* | How well does my CV match this specific vacancy? | Your CV, your portfolio or website if you like, and the vacancy text or link. |
+| [Resume Matcher](resume-matcher/SKILL.md) *(beta)* | How do I adapt my CV to this specific vacancy? | Your CV and the vacancy text or link. |
 
 ## Personal Job Board *(beta)*
 
@@ -19,7 +20,7 @@ Job Finder collects the vacancies it finds on your own [Personal Job Board](pers
 - On the free plan, Claude shows the 10 best vacancies as a list in the chat. In other assistants, you get the list and reports in the chat too.
 - You can download the board as an HTML file and keep working with it in a browser.
 
-Tailoring your CV for a vacancy and exporting it as a PDF is coming next.
+Tailoring your CV for a vacancy works in the chat with [Resume Matcher](resume-matcher/SKILL.md). The board doesn't have a button for it yet.
 
 ## Getting started
 
